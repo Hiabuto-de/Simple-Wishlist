@@ -1,0 +1,13 @@
+# Wishlist secrets & local artifacts
+config/config.php
+data/
+*.log
+*.tmp
+.cache/
+.env
+*.pem
+*.key
+id_*
+.ssh/
+data/
+node_modules/
